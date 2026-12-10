@@ -1,0 +1,8 @@
+# Stage only the reviewed release files. Add new public paths individually.
+*
+!/.gitignore
+!/README.md
+!/sms_model.py
+!/sms_details.py
+!/topic_rules.json
+!/make_demo_data.py
